@@ -1,0 +1,6 @@
+Books scraped: 60
+Price (GBP): min 12.84 | median 33.48 | mean 35.00 | max 57.31
+Cheapest: In Her Wake (12.84)
+Most expensive: Slow States of Collapse: Poems (57.31)
+In stock: 60 / 60
+Ratings: 5★ x14, 4★ x10, 3★ x13, 2★ x8, 1★ x15
